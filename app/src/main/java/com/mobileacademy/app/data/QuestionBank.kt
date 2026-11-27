@@ -1,0 +1,59 @@
+package com.mobileacademy.app.data
+
+object QuestionBank {
+    val levels = listOf("Entrada", "Básico", "Medio", "Alto")
+
+    val questions = listOf(
+        // ENTRADA
+        q(1,"Entrada","Fundamentos","¿Qué es una aplicación móvil?","📱", listOf("Un programa diseñado para ejecutarse en dispositivos móviles","Un componente físico del teléfono","Un sistema operativo de escritorio","Un lenguaje de programación"),0,"Es un software creado para funcionar en teléfonos o tabletas."),
+        q(2,"Entrada","Kotlin","¿Cuál es la extensión habitual de un archivo Kotlin?","📄",listOf(".java",".kt",".xml",".apk"),1,"Los archivos fuente Kotlin utilizan normalmente la extensión .kt."),
+        q(3,"Entrada","Android Studio","¿Cuál es el IDE oficial para desarrollar aplicaciones Android?","🛠️",listOf("Visual Studio","Xcode","Android Studio","Photoshop"),2,"Android Studio es el entorno de desarrollo integrado oficial de Android."),
+        q(4,"Entrada","Interfaz","¿Qué representa un botón en una interfaz?","🔘",listOf("Un elemento que permite ejecutar una acción","Una base de datos","Un permiso del sistema","Un archivo de imagen"),0,"Un botón es un componente interactivo que ejecuta una acción cuando el usuario lo activa."),
+        q(5,"Entrada","Kotlin","¿Qué palabra declara una variable que no se puede reasignar en Kotlin?","💻",listOf("var","val","fun","class"),1,"val declara una referencia de solo lectura; var permite reasignarla."),
+        q(6,"Entrada","Android","¿Qué sistema operativo utilizan principalmente las aplicaciones Android?","🤖",listOf("iOS","Windows Phone","Android","macOS"),2,"Las aplicaciones de este proyecto están destinadas al sistema operativo Android."),
+        q(7,"Entrada","Archivos","¿Para qué se utiliza normalmente un archivo XML en Android tradicional?","🧩",listOf("Definir diseños y recursos","Compilar Kotlin","Almacenar contraseñas","Ejecutar consultas SQL"),0,"XML se ha utilizado para declarar layouts, recursos y configuraciones."),
+        q(8,"Entrada","Tipos de datos","¿Qué tipo representa un valor verdadero o falso?","🔣",listOf("String","Int","Boolean","Double"),2,"Boolean representa los valores true y false."),
+        q(9,"Entrada","Interfaz","En una pantalla, ¿qué es una interfaz de usuario (UI)?","🎨",listOf("Lo que permite al usuario interactuar con la aplicación","El procesador del teléfono","La conexión Wi-Fi","El almacenamiento interno"),0,"La UI reúne los elementos visuales e interactivos de la aplicación."),
+        q(10,"Entrada","Kotlin","Verdadero o falso: una variable declarada con val puede reasignarse después de inicializarse.","⚖️",listOf("Verdadero","Falso"),1,"val declara una referencia de solo lectura: no se puede reasignar después de inicializarse."),
+
+        // BÁSICO
+        q(11,"Básico","Kotlin","¿Qué palabra se utiliza para declarar una función en Kotlin?","🧠",listOf("func","function","fun","method"),2,"La palabra reservada fun declara funciones en Kotlin."),
+        q(12,"Básico","Kotlin","¿Qué imprime este código?","⌨️",listOf("Hola","Adiós","Error","No imprime nada"),0,"println muestra en consola el texto indicado.","println(\"Hola\")"),
+        q(13,"Básico","Activities","¿Qué representa una Activity en Android tradicional?","🪟",listOf("Una pantalla o punto de interacción de la app","Una tabla SQL","Una imagen vectorial","Un servicio web"),0,"Una Activity administra una interacción/pantalla de la aplicación, aunque Compose también puede alojarse en una sola Activity."),
+        q(14,"Básico","Intents","¿Para qué se utiliza un Intent?","🧭",listOf("Solicitar una acción o iniciar un componente","Diseñar colores","Crear una tabla","Medir memoria"),0,"Los Intents permiten comunicar componentes y solicitar acciones, como abrir otra Activity."),
+        q(15,"Básico","Ciclo de vida","¿Qué callback indica que una Activity comienza a ser visible?","👁️",listOf("onPause()","onStop()","onStart()","onDestroy()"),2,"onStart se ejecuta cuando la Activity pasa a ser visible para el usuario."),
+        q(16,"Básico","Compose","¿Qué anotación identifica una función componible?","🧱",listOf("@Composable","@PreviewOnly","@AndroidUI","@Screen"),0,"@Composable permite que una función participe en la composición de la interfaz."),
+        q(17,"Básico","Diseño","¿Qué componente de Compose organiza elementos verticalmente?","📐",listOf("Row","Column","BoxOnly","CanvasText"),1,"Column dispone sus elementos hijos uno debajo del otro."),
+        q(18,"Básico","Condicionales","¿Qué estructura permite ejecutar código según una condición?","🔀",listOf("if","package","import","data"),0,"if permite ejecutar una rama cuando una condición es verdadera."),
+        q(19,"Básico","Listas","¿Qué colección mantiene elementos en un orden y permite acceder por índice?","📚",listOf("List","Boolean","Unit","Char"),0,"List representa una colección ordenada de elementos."),
+        q(20,"Básico","Recursos","¿Dónde se suelen guardar imágenes rasterizadas de Android?","🖼️",listOf("res/drawable","src/main/kotlin","gradle/wrapper","manifests/java"),0,"Los recursos gráficos se almacenan habitualmente en res/drawable o carpetas drawable específicas."),
+
+        // MEDIO
+        q(21,"Medio","Room","¿Qué función cumple Room en una aplicación Android?","🗄️",listOf("Abstraer el acceso a SQLite","Diseñar animaciones","Consumir Bluetooth","Crear Activities"),0,"Room proporciona una capa de abstracción sobre SQLite con entidades, DAO y base de datos."),
+        q(22,"Medio","API REST","¿Qué formato se utiliza frecuentemente para intercambiar datos con una API REST?","🌐",listOf("JSON","MP3","PNG","APK"),0,"JSON es un formato de intercambio de datos muy utilizado en servicios web."),
+        q(23,"Medio","Coroutines","¿Para qué sirven las coroutines de Kotlin?","⏱️",listOf("Gestionar tareas suspendibles de forma estructurada","Crear imágenes","Reemplazar la base de datos","Diseñar botones"),0,"Las coroutines facilitan operaciones asíncronas sin bloquear el hilo principal."),
+        q(24,"Medio","MVVM","En MVVM, ¿qué responsabilidad tiene el ViewModel?","🏗️",listOf("Mantener y gestionar estado de UI y lógica de presentación","Dibujar directamente cada píxel","Ser la base de datos física","Reemplazar AndroidManifest"),0,"El ViewModel expone estado y lógica de presentación separada de la interfaz."),
+        q(25,"Medio","Compose","¿Qué provoca normalmente una recomposición en Compose?","🔄",listOf("Un cambio en el estado observado por la UI","Cambiar el nombre del proyecto","Apagar el dispositivo","Crear un APK"),0,"Cuando cambia un estado del que depende una función composable, Compose puede recomponerla."),
+        q(26,"Medio","HTTP","¿Qué indica generalmente el código HTTP 404?","🚦",listOf("Recurso no encontrado","Solicitud exitosa","Error interno del servidor","Acceso autorizado"),0,"404 significa Not Found: el recurso solicitado no se encontró."),
+        q(27,"Medio","Seguridad","¿Dónde es más apropiado guardar un token sensible?","🔐",listOf("En almacenamiento seguro y protegido, evitando texto plano","En un Text visible","En un archivo público de recursos","En el nombre del paquete"),0,"Los secretos no deben almacenarse en texto plano; se debe usar almacenamiento seguro y buenas prácticas de gestión de credenciales."),
+        q(28,"Medio","Navegación","¿Qué facilita Navigation Compose?","🗺️",listOf("Gestionar destinos y navegación entre pantallas composables","Crear consultas SQL","Compilar recursos","Solicitar permisos automáticamente"),0,"Navigation Compose permite definir rutas y navegar entre destinos de interfaz."),
+        q(29,"Medio","Permisos","¿Qué debe hacer una app antes de usar una función protegida por permiso en tiempo de ejecución?","🛡️",listOf("Comprobar y solicitar el permiso cuando corresponda","Ignorar el permiso","Reiniciar el teléfono","Crear una tabla"),0,"La app debe comprobar si el permiso fue concedido y solicitarlo cuando la plataforma lo requiera."),
+        q(30,"Medio","Pruebas","¿Qué busca una prueba unitaria?","🧪",listOf("Verificar una unidad pequeña de lógica de forma aislada","Medir el brillo de pantalla","Publicar la aplicación","Diseñar iconos"),0,"Las pruebas unitarias validan comportamientos concretos de funciones o clases."),
+
+        // ALTO
+        q(31,"Alto","Arquitectura","¿Qué ventaja aporta separar UI, dominio y datos?","🏛️",listOf("Reduce acoplamiento y mejora mantenibilidad y pruebas","Aumenta necesariamente el consumo de batería","Elimina la necesidad de pruebas","Evita todas las excepciones"),0,"La separación de responsabilidades facilita evolución, pruebas y mantenimiento."),
+        q(32,"Alto","Coroutines","¿Qué diferencia principal tiene Dispatchers.IO?","⚙️",listOf("Está pensado para operaciones bloqueantes de entrada/salida","Solo dibuja interfaces","Ejecuta exclusivamente animaciones","Sustituye Room"),0,"Dispatchers.IO está optimizado para tareas de entrada/salida como operaciones de archivos o red."),
+        q(33,"Alto","Room","¿Qué representa un DAO en Room?","🗃️",listOf("Un objeto que define métodos de acceso a datos","Una pantalla","Un permiso","Un componente gráfico"),0,"DAO significa Data Access Object y define consultas e inserciones sobre la base de datos."),
+        q(34,"Alto","Flujos","¿Para qué se utiliza StateFlow en una arquitectura Android?","📡",listOf("Exponer estado observable que conserva un valor actual","Guardar imágenes en disco","Reemplazar el compilador","Solicitar permisos"),0,"StateFlow representa un flujo observable de estado con un valor actual."),
+        q(35,"Alto","Rendimiento","¿Por qué se deben evitar operaciones pesadas en el hilo principal?","🚀",listOf("Pueden bloquear la UI y provocar una aplicación que no responde","Porque Kotlin no las permite","Porque eliminan la base de datos","Porque impiden usar Compose"),0,"El hilo principal debe mantenerse libre para procesar eventos y dibujar la interfaz."),
+        q(36,"Alto","Seguridad","¿Qué práctica es recomendable al consumir una API?","🔒",listOf("Usar HTTPS y validar respuestas y errores","Desactivar toda validación","Guardar claves privadas en el repositorio","Aceptar cualquier certificado"),0,"HTTPS protege el transporte y la app debe validar estados, datos y errores."),
+        q(37,"Alto","Diseño","¿Qué principio describe que una clase tenga una única razón para cambiar?","🧩",listOf("Responsabilidad única","Sustitución de Liskov","Inversión de dependencias","Segregación de interfaces"),0,"El principio de responsabilidad única propone una responsabilidad bien definida por módulo."),
+        q(38,"Alto","Pruebas","¿Qué prueba verifica la interacción entre varias capas o componentes reales?","🔬",listOf("Prueba de integración","Prueba de color","Prueba de compilación solamente","Prueba manual de iconos"),0,"Las pruebas de integración validan la colaboración entre componentes."),
+        q(39,"Alto","Persistencia","¿Qué beneficio ofrecen las transacciones en una base de datos?","📦",listOf("Agrupar operaciones para mantener consistencia ante fallos","Acelerar siempre cualquier consulta","Eliminar las claves primarias","Convertir SQL en Kotlin"),0,"Una transacción permite ejecutar un conjunto de operaciones como una unidad consistente."),
+        q(40,"Alto","Arquitectura","¿Qué significa inyección de dependencias?","🔌",listOf("Proporcionar a una clase las dependencias que necesita desde fuera","Crear variables globales para todo","Duplicar todas las clases","Eliminar interfaces"),0,"La inyección de dependencias reduce acoplamiento y facilita sustituir implementaciones y probar componentes.")
+    )
+
+    private fun q(id: Int, level: String, topic: String, prompt: String, visual: String,
+                  options: List<String>, answer: Int, explanation: String, code: String? = null) =
+        QuizQuestion(id, level, topic, prompt, visual, code, options, answer, explanation)
+}
